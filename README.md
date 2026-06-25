@@ -1,12 +1,11 @@
-# zhihu2md: 将知乎专栏的文章转成 HTML 及 Markdown 格式
+# zhihu2md
 
 本 python 脚本可以将知乎专栏的文章转成 HTML 及 Markdown 格式并将文章中的图片一起储存在本地。
 
 提供的功能有：
 
-* 将知乎专栏的文章转成 Markdown 格式，并且将文章中的图片全部存储到本地
+* 将知乎专栏的文章转成 Markdown 格式
 * 可以选择将文章中的 TeX 公式以 TeX 代码的形式加载到 Markdown 文档中
-* 目前暂未支持文章中插入视频
 
 ## 安装
 
@@ -76,3 +75,6 @@ article = Article(article_id, config)
 
 print(article.markdown)
 ```
+
+## 致谢
+本仓库在 https://github.com/Evian-Zhang/Zhihu2Markdown 基础上修改
